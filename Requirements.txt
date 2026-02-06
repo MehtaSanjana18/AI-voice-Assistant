@@ -1,0 +1,15 @@
+pyttsx3
+SpeechRecognition
+pyaudio
+wikipedia
+pywhatkit
+pyjokes
+psutil
+pyautogui
+requests
+pygame
+numpy
+Pillow
+googlesearch-python
+opencv-contrib-python
+
